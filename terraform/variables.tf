@@ -7,7 +7,11 @@ variable "app_name" {
 variable "app_version" {
   type        = string
   description = "The application version number"
+<<<<<<< HEAD
   default     = "0.1.8"
+=======
+  default     = "0.1.7"
+>>>>>>> origin/main
 }
 
 variable "aws_region" {
